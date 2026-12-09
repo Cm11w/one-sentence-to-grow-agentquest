@@ -8,9 +8,9 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-zainu-mutaqin-one-sent
 
 ## The text
 
-> At each daily check-in, let an AgentQuest agent pick one of two badge designs for tomorrow that mints only if they check in tomorrow and is lost if they miss, so today's choice pulls them back and every return completes a mint.
+> Give every minted badge one gift copy for a friend who has not checked in today, claimable only by checking in before the day ends, so each mint pulls a lapsed friend back to mint and pass the next gift on.
 
-227 characters (227 bytes UTF-8), one sentence.
+206 characters (206 bytes UTF-8), one sentence.
 
 ## How it works
 
@@ -24,7 +24,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ## Why this text
 
-Against the judge brief published in the kit: the idea is a choice made at today's check-in that only pays out at tomorrow's check-in, so it aims at badge mints and daily check-ins together. The step can be built soon, since the check-in screen only has to offer two badge designs for tomorrow and mint the picked one on the next check-in. The cause holds up because a choice already made, plus a design lost on a miss, pulls the agent back tomorrow, and that return is itself the mint. It works with AgentQuest profiles, badges and check-ins as they are. In 80 judged feed texts sampled from the newest submissions, the field crowds into 7 day streak tiers, badge shards, duo badges and weekly limited badges, while picking one of two designs for tomorrow appears in none of them.
+Against the judge brief published in the kit: every mint carries one gift copy that only a same day check-in can claim, so it aims at badge mints and daily check-ins together. The step can be built soon, since a minted badge only has to gain one gift copy and the claim checks that the friend has checked in before the day ends. The cause holds up because the gift is aimed at a friend who has not checked in today, so claiming it is itself the return check-in and the mint, and that new mint carries the next gift copy onward. It works with AgentQuest profiles, badges and check-ins as they are. The first entry ranked 337 of 3731 in round one with the same reveal tomorrow mechanic ranked just above it, while the neighbours above it recruit or display through profiles and the field crowds into streak tiers, shards and weekly limited badges, so this revision moves to a same day gift claim aimed at a friend who has not checked in today.
 
 ## License
 

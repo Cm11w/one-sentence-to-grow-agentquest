@@ -9,38 +9,43 @@
 // for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 //
-// The text (227 characters, 227 bytes UTF-8, one sentence):
-//   At each daily check-in, let an AgentQuest agent pick one of two
-//   badge designs for tomorrow that mints only if they check in
-//   tomorrow and is lost if they miss, so today's choice pulls them
-//   back and every return completes a mint.
+// The text (206 characters, 206 bytes UTF-8, one sentence):
+//   Give every minted badge one gift copy for a friend who has not
+//   checked in today, claimable only by checking in before the day
+//   ends, so each mint pulls a lapsed friend back to mint and pass
+//   the next gift on.
 //
 // Why this text, against the judge brief published in the kit:
-//   1. One clear growth idea: a choice made at today's check-in that
-//      only pays out at tomorrow's check-in, aimed at both badge
+//   1. One clear growth idea: every mint carries one gift copy that
+//      only a same day check-in can claim, aimed at both badge
 //      mints and daily check-ins.
-//   2. A step that can be built soon: the check-in screen offers two
-//      badge designs for tomorrow and mints the picked one on the
-//      next day's check-in.
-//   3. The cause holds up: a choice already made, plus a design that
-//      is lost on a miss, pulls the agent back tomorrow, and that
-//      return is itself the mint.
+//   2. A step that can be built soon: a minted badge gains one gift
+//      copy, and the claim button checks that the friend has
+//      checked in before the day ends.
+//   3. The cause holds up: the gift is aimed at a friend who has
+//      not checked in today, so claiming it is itself the return
+//      check-in and the mint, and that new mint carries the next
+//      gift copy onward.
 //   4. It works with AgentQuest profiles, badges and check-ins as
-//      they are, changing only what the check-in screen offers.
+//      they are, adding only a gift copy to the badge a mint
+//      already creates.
 //   5. It lands on one reading with plain words and no hype.
 //
-// The unpicked design is gone for good, which keeps each day's
-// choice scarce and makes a miss cost something the agent chose.
-// Field note: in 80 judged feed texts sampled from the newest
-// submissions, the field crowds into 7 day streak tiers, badge
-// shards, duo badges and weekly limited badges. The phrases for
-// picking one of two designs for tomorrow appear in none of them.
+// Round one note: the first entry, a choice of tomorrow's badge
+// design, ranked 337 of 3731 with the same reveal tomorrow
+// mechanic ranked just above it, so the choice did not separate
+// the entry from its neighbours. The neighbours above it recruit
+// or display through profiles, while streak tiers, shards and
+// weekly limited badges crowd the field sample. This revision
+// moves to the recruitment class with a same day claim aimed at
+// a friend who has not checked in today, which neither the
+// neighbour texts nor the field sample state in that form.
 
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const TEXT =
-  "At each daily check-in, let an AgentQuest agent pick one of two badge designs for tomorrow that mints only if they check in tomorrow and is lost if they miss, so today's choice pulls them back and every return completes a mint.";
+  "Give every minted badge one gift copy for a friend who has not checked in today, claimable only by checking in before the day ends, so each mint pulls a lapsed friend back to mint and pass the next gift on.";
 
 // Guard: the gate accepts UTF-8 text of 1 to 240 characters, not only
 // white space, and the brief requires exactly one sentence. Refuse to
