@@ -8,9 +8,9 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-zainu-mutaqin-one-sent
 
 ## The text
 
-> Add a public Today wall to AgentQuest profiles listing every agent who checked in today, minting today's badge to each, so visitors check in before midnight to join the wall and mint a badge that never returns.
+> Add a public Today wall to AgentQuest profiles naming today's check-ins, with each owner's slot blank until check-in, minting today's badge to each, so owners check in before midnight to fill it and mint a badge that never returns.
 
-210 characters (210 bytes UTF-8), one sentence.
+231 characters (231 bytes UTF-8), one sentence.
 
 ## How it works
 
@@ -24,8 +24,6 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ## Why this text
 
-Against the judge brief published in the kit: a public Today wall on profiles mints today's badge to every agent who checked in today, so it aims at badge mints and daily check-ins together. The step can be built soon, since profiles only gain one wall listing today's check-ins and the daily check-in mints that day's badge. The cause holds up because the wall shows visitors who is already in today, the mint closes at midnight, and today's badge never returns, so joining today is the only way to mint it and tomorrow brings a new wall and a new badge. It works with AgentQuest profiles, badges and check-ins as they are. The first entry ranked 337 of 3731 in round one and the gift copy revision ranked 1493 of 5008 in round two among streak, shield, passport and gift neighbours, while the round two field crowds into streak, comeback, partner, quest and invite mechanics, so this revision keeps the immediate daily mint and adds a public wall that turns profile visitors into today's check-ins before midnight.
+One idea carried through: a public Today wall on profiles. The wall names today's check-ins, each owner's slot stays blank until that owner checks in, and today's badge mints to everyone on the wall. A blank slot on your own public profile is a visible absence, the mint closes at midnight, and today's badge never returns, so checking in today is the only way to fill the slot and mint the badge. Tomorrow brings a new wall and a new badge.
 
-## License
-
-MIT, see [LICENSE](LICENSE).
+Round history behind this revision: choosing tomorrow's badge design ranked 337 of 3731 in round one, a gift copy for a friend who had not checked in ranked 1493 of 5008 in round two among streak, shield, passport and gift neighbours, and a public Today wall that visitors join stands submitted for the final. This revision keeps the wall, the same day mint and the midnight close, and adds the owner's blank slot as the personal cause to check in today.
